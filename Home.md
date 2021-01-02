@@ -1,1 +1,1 @@
-Welcome to the De-Googlization-Barrier wiki!
+Welcome to the De-Googlization Barrier wiki!
